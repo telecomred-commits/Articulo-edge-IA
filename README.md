@@ -1,11 +1,11 @@
 # Articulo-edge-IA
 # Dataset de Movimiento: Reposo, Suave y Brusco
-Este repositorio contiene un dataset con aproximadamente **45.000 muestras** de datos de movimiento. Cada muestra está organizada en **6 columnas**, correspondientes a las señales registradas por el sensor de movimiento durante tres condiciones principales:
+Este repositorio contiene un dataset con aproximadamente **45.000 muestras** de datos de movimiento en los ejes X,y y Z. Cada muestra está organizada en **6 columnas**, correspondientes a las señales registradas por el sensor de movimiento durante tres condiciones principales:
 * Movimiento en reposo
 * Movimiento suave
 * Movimiento brusco
 ## Descripción del dataset
-El dataset fue elaborado a partir de un prototipo físico basado en un **ESP32**, conectado a un **giroscopio/MPU** y a una **pantalla OLED** para la visualización de información durante las pruebas. El sistema permitió capturar señales de movimiento en diferentes condiciones de uso.
+El dataset fue elaborado a partir de un prototipo físico basado en un **ESP32**, conectado a un **giroscopio/MPU6050** y a una **pantalla OLED** para la visualización de información durante las pruebas. El sistema permitió capturar señales de movimiento en diferentes condiciones de uso.
 Las muestras fueron tomadas a partir de pruebas realizadas con **cinco usuarios**, con el propósito de obtener datos representativos para el análisis y posterior entrenamiento de un modelo de inteligencia artificial orientado a la clasificación de patrones de movimiento.
 ## Proceso realizado
 El desarrollo del dataset y del modelo incluyó las siguientes etapas:
